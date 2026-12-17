@@ -43,16 +43,6 @@ I build small, offline-first tools for myself. I did an internship as an AI-inte
 
 <br/>
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=johncarlangelo&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=6A4C93&currStreakLabel=A78BFA"/>
-
-</div>
-
-<br/>
-
 ## 💻 Tech Stack
 
 <div align="center">
